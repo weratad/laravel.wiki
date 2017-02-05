@@ -1,0 +1,1 @@
+แก้ปัญหา laravel หา class ไม่เจอ ให้ composer dump-autoload
