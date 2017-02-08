@@ -1,0 +1,1 @@
+http://laraveldaily.com/foreign-keys-with-migrations-dont-forget-unsigned/
