@@ -1,0 +1,1 @@
+http://www.pascallandau.com/blog/laravel-with-phpunit-on-vagrant-in-phpstorm/
